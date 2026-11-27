@@ -1,0 +1,6 @@
+{
+  "name": "PAUSA — Detección de Fatiga y Descansos",
+  "description": "Sistema inteligente de estimación de fatiga y recomendación de pausas de descanso con visión artificial local en el navegador.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
